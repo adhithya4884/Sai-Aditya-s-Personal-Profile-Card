@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nagadapally Sai Aditya — Full-Stack Developer & Data Analyst</title>
+  <meta name="description" content="Portfolio & Developer Profile of Nagadapally Sai Aditya, B.Tech CSE Student, Full-Stack Developer and Data Analysis Intern." />
+  
+  <link rel="stylesheet" href="./src/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- Floating Rich Popover Tooltip -->
+  <div id="rich-tooltip" class="rich-tooltip">
+    <div class="rich-tooltip-title" id="tooltip-title"></div>
+    <div class="rich-tooltip-body" id="tooltip-body"></div>
+  </div>
+
+  <!-- Photo Lightbox Zoom Modal -->
+  <div id="photo-lightbox" class="lightbox-modal-backdrop" onclick="window.closePhotoLightbox()">
+    <div class="lightbox-content-box" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="window.closePhotoLightbox()">&times;</button>
+      <h3 style="font-size: 1.35rem; margin-bottom: 1rem; color: var(--accent-cyan);">Nagadapally Sai Aditya</h3>
+      <img src="./assets/aditya_photo.jpg" alt="Nagadapally Sai Aditya Full Portrait" class="lightbox-image" />
+      <p style="color: var(--text-secondary); font-size: 0.9rem;">
+        B.Tech CSE Student • Full-Stack Developer & Data Analyst Intern
+      </p>
+    </div>
+  </div>
+
+  <!-- Top SaaS Header Navbar -->
+  <header class="header-navbar">
+    <div class="header-container">
+      <a href="#" class="logo-brand">
+        <div class="logo-icon">&lt;/&gt;</div>
+        <span>Sai Aditya<span style="color: var(--accent-cyan);">.dev</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link">Overview</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#terminal" class="nav-link">Terminal</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle-btn" class="btn-icon" title="Toggle Light/Dark Theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+        <button id="download-pdf-btn" class="btn-secondary" title="Export HTML to PDF Resume">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          <span>Export PDF</span>
+        </button>
+        <button class="btn-primary open-contact-modal">
+          <span>Contact Me</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section & Personal Profile Card -->
+  <section id="hero" class="hero-section">
+    <div class="status-badge">
+      <span class="pulse-dot"></span>
+      <span id="hero-status">Actively Seeking Full-Stack Developer Intern Roles</span>
+    </div>
+
+    <div class="hero-grid">
+      <!-- Left Column: Hero Headline & Objective -->
+      <div class="hero-text-block">
+        <h1 class="hero-title">
+          Building <span class="gradient-text">Secure Full-Stack Web Apps</span> & Data Insights
+        </h1>
+        <p class="hero-subtitle" id="hero-bio">
+          Motivated Computer Science Engineering student at Malla Reddy University (8.0 CGPA) with hands-on experience in Node.js, Python, Django, MySQL, WebSockets, and Data Analytics.
+        </p>
+
+        <div class="hero-cta-group">
+          <button class="btn-primary open-contact-modal">
+            <span>Hire / Contact Me</span>
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </button>
+          <button id="hero-download-pdf" class="btn-secondary">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <span>Download PDF Resume</span>
+          </button>
+          <button id="copy-email-btn" class="btn-secondary" title="Copy Email">
+            <span>Copy Email</span>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Column: Personal Profile Card -->
+      <div class="profile-card" id="profile">
+        <div class="profile-card-header">
+          <!-- Profile Avatar Wrapper with Click Lightbox Zoom -->
+          <div class="profile-avatar-wrapper" onclick="window.openPhotoLightbox()" title="Click to enlarge photo">
+            <img id="card-avatar" src="" alt="Nagadapally Sai Aditya" class="profile-avatar" />
+            <div class="profile-verified-badge" title="CSE Engineering Student">✓</div>
+          </div>
+          <div class="profile-meta">
+            <h3 id="card-name">Nagadapally Sai Aditya</h3>
+            <p id="card-handle">@adhithya4884</p>
+            <div class="profile-location">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span id="card-location">Hyderabad, Telangana, India</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="profile-bio" id="card-bio">
+          Computer Science Engineering student seeking Full-Stack Intern roles. Experience in building REST APIs, WebSockets, Python EDA, and database integrations.
+        </p>
+
+        <!-- Skill Pills with Hover Popover Tooltips -->
+        <div class="profile-skills-pills" id="profile-skill-pills-container">
+          <!-- Rendered dynamically with rich hover popups -->
+        </div>
+
+        <!-- Social & Direct Contact Buttons -->
+        <div class="social-links-bar" id="social-links-container">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Direct Contact Info Display Card (On-Page Phone & Email Details) -->
+        <div class="contact-display-card">
+          <div class="contact-info-row">
+            <span class="contact-info-label">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              Email:
+            </span>
+            <a href="mailto:nsaiadithya4884@gmail.com" class="contact-info-val" id="display-email-link" title="Click to send email">nsaiadithya4884@gmail.com</a>
+          </div>
+          <div class="contact-info-row">
+            <span class="contact-info-label">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              Phone:
+            </span>
+            <a href="tel:+917569316361" class="contact-info-val" id="display-phone-link" title="Click to call">+91 7569316361</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Stats & Metrics Bar -->
+  <section class="metrics-section">
+    <div class="metrics-grid" id="metrics-container">
+      <!-- Populated dynamically -->
+    </div>
+  </section>
+
+  <!-- Internship Experience Section -->
+  <section id="experience" class="experience-section">
+    <div class="section-header">
+      <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+      <p class="section-subtitle">Hands-on experience in full-stack development, backend APIs, frontend UI, and data analytics.</p>
+    </div>
+
+    <div class="experience-grid" id="experience-container">
+      <!-- Populated dynamically -->
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="section-header">
+      <h2 class="section-title">Featured <span class="gradient-text">Full-Stack Projects</span></h2>
+      <p class="section-subtitle">Web applications built with user authentication, real-time messaging, and database architecture.</p>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      <button class="filter-btn" data-filter="backend">Backend / Auth</button>
+    </div>
+
+    <div class="projects-grid" id="projects-container">
+      <!-- Populated dynamically -->
+    </div>
+  </section>
+
+  <!-- Education & Certifications Section -->
+  <section id="education" class="edu-cert-section">
+    <div class="section-header">
+      <h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2>
+      <p class="section-subtitle">Academic record and verified industry learning certifications.</p>
+    </div>
+
+    <div class="edu-cert-grid">
+      <!-- Education Column -->
+      <div>
+        <h3 style="font-size: 1.35rem; margin-bottom: 1.25rem; color: var(--accent-cyan);">🎓 Academic Education</h3>
+        <div id="education-container"></div>
+      </div>
+
+      <!-- Certifications Column -->
+      <div>
+        <h3 style="font-size: 1.35rem; margin-bottom: 1.25rem; color: var(--accent-violet);">🏆 Certifications</h3>
+        <div id="certifications-container"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Matrix Section (Sidebar Master-Detail Layout) -->
+  <section id="skills" class="skills-section">
+    <div class="section-header">
+      <h2 class="section-title">Technical <span class="gradient-text">Skills Matrix</span></h2>
+      <p class="section-subtitle">Select a skill domain from the left menu to inspect detailed proficiency metrics.</p>
+    </div>
+
+    <div class="skills-master-detail">
+      <!-- Left Sidebar Navigation -->
+      <div class="skills-sidebar-nav" id="skills-sidebar-nav">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Right Detail Display Panel -->
+      <div class="skills-detail-display" id="skills-detail-display">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Terminal / Code Playground Section -->
+  <section id="terminal" class="terminal-section">
+    <div class="section-header">
+      <h2 class="section-title">Interactive <span class="gradient-text">Aditya CLI</span></h2>
+      <p class="section-subtitle">Type standard terminal commands or click any chip below to run commands instantly!</p>
+    </div>
+
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="terminal-dot dot-red"></span>
+          <span class="terminal-dot dot-yellow"></span>
+          <span class="terminal-dot dot-green"></span>
+        </div>
+        <div class="terminal-title">aditya@malareddy-univ: ~ (zsh)</div>
+        <div style="width: 40px;"></div>
+      </div>
+      <div class="terminal-body" id="terminal-body">
+        <div class="terminal-line">
+          <span class="terminal-output" style="color: var(--accent-cyan);">Terminal ready! Type bio, skills, projects or click any chip below.</span>
+        </div>
+      </div>
+      
+      <!-- Clickable Command Quick Chips -->
+      <div class="terminal-quick-chips">
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('bio')">bio</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('education')">education</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('skills')">skills</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('projects')">projects</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('internships')">internships</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('certs')">certs</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('contact')">contact</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('pdf')">pdf</button>
+        <button type="button" class="term-chip" onclick="window.runTerminalCmd('clear')">clear</button>
+      </div>
+
+      <div style="padding: 0.75rem 1.5rem 1.25rem;">
+        <div class="terminal-input-wrapper">
+          <span class="terminal-prompt">aditya@malareddy-univ:~$</span>
+          <input type="text" id="terminal-input" class="terminal-input" placeholder="type bio, skills, or projects..." autocomplete="off" onkeydown="if(event.key==='Enter'){ event.preventDefault(); window.handleTerminalInput(); }" />
+          <button type="button" id="run-terminal-cmd" class="btn-primary" style="padding: 0.35rem 0.85rem; font-size: 0.82rem; border-radius: 6px;" onclick="window.handleTerminalInput()">
+            <span>Run ↵</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Modal -->
+  <div class="contact-modal-backdrop" id="contact-modal">
+    <div class="contact-modal-content">
+      <button class="modal-close-btn" id="close-contact-modal">&times;</button>
+      <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Contact Nagadapally Sai Aditya</h3>
+      <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 0.95rem;">
+        Reach out directly for Full-Stack Intern opportunities, software development roles, or project collaborations.
+      </p>
+
+      <form id="contact-form">
+        <div class="form-group">
+          <label class="form-label" for="contact-name">Your Name</label>
+          <input type="text" id="contact-name" class="form-input" placeholder="e.g. Hiring Manager" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="contact-email">Email Address</label>
+          <input type="email" id="contact-email" class="form-input" placeholder="recruiter@company.com" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="contact-message">Internship Role / Message</label>
+          <textarea id="contact-message" class="form-textarea" placeholder="Details about the role or opportunity..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 0.85rem;">
+          <span>Send Message</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Project Specs Detail Modal -->
+  <div class="contact-modal-backdrop" id="project-modal">
+    <div class="contact-modal-content" style="max-width: 650px;">
+      <button class="modal-close-btn" id="close-project-modal">&times;</button>
+      <span class="project-tagline" id="modal-project-tagline" style="display: block; margin-bottom: 0.5rem;"></span>
+      <h3 style="font-size: 1.75rem; margin-bottom: 1rem;" id="modal-project-title"></h3>
+      
+      <h4 style="margin-bottom: 0.5rem; color: var(--accent-cyan);">Architecture Breakdown</h4>
+      <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 0.95rem; line-height: 1.6;" id="modal-project-desc"></p>
+
+      <h4 style="margin-bottom: 0.5rem; color: var(--accent-violet);">Key Technical Highlights</h4>
+      <ul style="color: var(--text-secondary); list-style: none; padding: 0; line-height: 1.8; font-size: 0.95rem;" id="modal-project-features">
+      </ul>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toast">
+    <span style="color: var(--accent-emerald); font-weight: bold;">✓</span>
+    <span class="toast-message">Notification message</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="footer-container">
+      <div class="footer-text">
+        © 2026 Nagadapally Sai Aditya. All rights reserved. Designed with modern SaaS aesthetics.
+      </div>
+      <div style="display: flex; gap: 1rem;">
+        <a href="https://github.com/adhithya4884" target="_blank" class="nav-link">GitHub</a>
+        <a href="https://linkedin.com/in/nsaiaditya4884" target="_blank" class="nav-link">LinkedIn</a>
+        <a href="mailto:nsaiadithya4884@gmail.com" class="nav-link">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

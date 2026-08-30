@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nagadapally Sai Aditya — Resume PDF</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1f2937;
+      background: #f3f4f6;
+      padding: 20px;
+    }
+
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    .resume-header {
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .name-title h1 {
+      font-size: 24px;
+      color: #111827;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .contact-info {
+      text-align: right;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #4b5563;
+    }
+
+    .contact-info a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #2563eb;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 4px;
+      margin-top: 18px;
+      margin-bottom: 10px;
+    }
+
+    p, li {
+      font-size: 13px;
+      color: #374151;
+      line-height: 1.5;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 13.5px;
+      color: #111827;
+      margin-top: 8px;
+    }
+
+    .item-sub {
+      color: #6b7280;
+      font-size: 12.5px;
+      margin-bottom: 4px;
+      font-style: italic;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .print-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(37,99,235,0.3);
+    }
+
+    @media print {
+      body { background: white; padding: 0; }
+      .resume-container { box-shadow: none; padding: 0; max-width: 100%; }
+      .print-btn { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="print-btn" onclick="window.print()">📥 Print / Save as PDF</button>
+
+  <div class="resume-container">
+    <div class="resume-header">
+      <div class="name-title">
+        <h1>Nagadapally Sai Aditya</h1>
+        <p style="color: #2563eb; font-weight: 600; font-size: 14px; margin-top: 4px;">Full-Stack Developer & Data Analyst Intern</p>
+      </div>
+      <div class="contact-info">
+        +91 7569316361 | <a href="mailto:nsaiadithya4884@gmail.com">nsaiadithya4884@gmail.com</a><br>
+        <a href="https://linkedin.com/in/nsaiaditya4884" target="_blank">linkedin.com/in/nsaiaditya4884</a><br>
+        <a href="https://github.com/adhithya4884" target="_blank">github.com/adhithya4884</a>
+      </div>
+    </div>
+
+    <div class="section-title">Objective</div>
+    <p>Motivated Computer Science Engineering student with practical experience in full-stack web development and data analysis. Seeking a Full-Stack Developer Intern role to build secure, scalable web applications, while leveraging analytical skills to extract meaningful insights from data.</p>
+
+    <div class="section-title">Education</div>
+    <div class="item-header">
+      <span>Bachelor of Technology (B.Tech) in CSE</span>
+      <span>Aug 2023 – Present</span>
+    </div>
+    <div class="item-sub">Malla Reddy University, Hyderabad | CGPA: 8.0/10</div>
+
+    <div class="item-header">
+      <span>Intermediate Education (MPC)</span>
+      <span>Jun 2021 – Apr 2023</span>
+    </div>
+    <div class="item-sub">Sri Chaitanya Junior College | Percentage: 90%</div>
+
+    <div class="item-header">
+      <span>SSC, Class X</span>
+      <span>Jun 2020 – Mar 2021</span>
+    </div>
+    <div class="item-sub">Vidya Bharathi High School | CGPA: 9.5</div>
+
+    <div class="section-title">Skills</div>
+    <div class="skills-grid">
+      <p><strong>Technical Skills:</strong> Python, Java, JavaScript, SQL, HTML, CSS</p>
+      <p><strong>Web & Backend:</strong> Node.js, Django, Spring Framework</p>
+      <p><strong>Databases & Tools:</strong> MySQL, Git, GitHub</p>
+      <p><strong>Operating Systems:</strong> Linux, Windows</p>
+    </div>
+    <p style="margin-top: 4px;"><strong>Soft Skills:</strong> Problem-solving, Analytical thinking, Communication, Teamwork</p>
+
+    <div class="section-title">Projects</div>
+    <div class="item-header">Local Store E-commerce Platform</div>
+    <ul>
+      <li>Developed a full-stack e-commerce app with user authentication, listings, cart, and order management.</li>
+      <li>Implemented backend APIs and database integration for efficient data handling.</li>
+      <li>Designed responsive user interfaces to enhance user experience.</li>
+    </ul>
+
+    <div class="item-header">Secure User Authentication System</div>
+    <ul>
+      <li>Built a secure authentication system with role-based access control.</li>
+      <li>Implemented login, registration, and session/JWT-based authentication.</li>
+      <li>Ensured secure handling of user credentials and protected application routes.</li>
+    </ul>
+
+    <div class="item-header">Real-Time Chat Application</div>
+    <ul>
+      <li>Developed a real-time chat application enabling instant communication using WebSockets.</li>
+      <li>Focused on message synchronization and responsive UI design.</li>
+    </ul>
+
+    <div class="section-title">Internship Experience</div>
+    <div class="item-header">
+      <span>Full-Stack Development Intern — Prodigy Infotech</span>
+      <span>Ongoing</span>
+    </div>
+    <ul>
+      <li>Developing full-stack web applications with frontend, backend, and database integration.</li>
+      <li>Implementing authentication, CRUD operations, and API-based workflows.</li>
+    </ul>
+
+    <div class="item-header">
+      <span>Data Analysis Intern — Sysslan IT Solutions</span>
+      <span>Ongoing</span>
+    </div>
+    <ul>
+      <li>Performing data cleaning, preprocessing, and exploratory data analysis using Python.</li>
+      <li>Analyzing train schedule datasets to extract route, duration, and traffic insights.</li>
+    </ul>
+
+    <div class="item-header">
+      <span>Frontend Development Intern — Saiket Systems</span>
+      <span>Completed</span>
+    </div>
+    <ul>
+      <li>Built responsive webpages using HTML, CSS, and JavaScript. Worked on UI layouts, DOM manipulation, and client-side logic.</li>
+    </ul>
+
+    <div class="section-title">Certifications</div>
+    <ul>
+      <li><strong>Deloitte</strong> – Data Analytics Job Simulation</li>
+      <li><strong>Google Analytics Certification</strong></li>
+    </ul>
+  </div>
+
+</body>
+</html>
